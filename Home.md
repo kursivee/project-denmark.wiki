@@ -1,6 +1,9 @@
 # Project Denmark
 
-Base Android Framework targeted for applications that primarily "Pick things up and put things down" (Hit service, Process Data, Render)
+## Goals
+
+* Provide a base Android Framework targeted for applications that primarily "Pick things up and put things down" (Hit service, Process Data, Render)
+* Create a documentation hub that the describes the underlying concepts and use cases of the project. Consumers should not just use the framework but also understand it. 
 
 ## Project Breakdown (In Progress)
 All DI and wiring will be handled by [Dagger 2](https://github.com/google/dagger)
