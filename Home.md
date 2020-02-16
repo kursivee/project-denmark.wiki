@@ -24,5 +24,13 @@ All DI and wiring will be handled by [Dagger 2](https://github.com/google/dagger
 * Biometrics
 * Logout handling
 
+## Builds
+* All gradle files will be written in `kts`. Strongly recommend using latest canary version for Android Studio.
+* All dependencies will leverage the `buildSrc` folder
+* All code MUST PASS static code analysis [detekt](https://github.com/arturbosch/detekt)
+* All code MUST BE appropriately documented and follow the [kotlin documentation standards](https://kotlinlang.org/docs/reference/kotlin-doc.html)
+* All code MUST PASS linting [ktlint](https://github.com/pinterest/ktlint)
+* All code MUST HAVE appropriate unit testing (Still defining what exactly this means...)
+
 ## Implementation Phases
 - [Phase 1: Implement Persistence and Logging Layer](https://github.com/kursivee/project-denmark/wiki/Phase-1)
