@@ -1,8 +1,4 @@
-# Phase 1
-
-Dependency Diagram
-
-https://drive.google.com/file/d/1EhA3WeR9EI5SVfBDUdKPkt6549tKQwR2/view?usp=sharing
+[Dependency Diagram](https://drive.google.com/file/d/1EhA3WeR9EI5SVfBDUdKPkt6549tKQwR2/view?usp=sharing)
 
 Create core layer implementation with the following modules. 
 
